@@ -1,10 +1,10 @@
 # death-tech-hackathon
-YOLO와 Gemini 1.5 Pro를 활용한 유품 및 디지털 유산 통합 정리
+YOLO와 Gemini 2.5 flash를 활용한 유품 및 디지털 유산 통합 정리
 
 # 🕊️ 유품 및 디지털 유산 통합 정리 솔루션
 
 ## 프로젝트 소개
-YOLO와 Gemini 1.5 Pro를 활용한 데스테크(Death-Tech) 솔루션
+YOLO와 Gemini 2.5 flash를 활용한 데스테크(Death-Tech) 솔루션
 
 ## 팀원
 - 주양덕 (PM : 주제선정, 데이터 수집, 발표)
